@@ -1,8 +1,8 @@
 # Emberwisp — a lantern arcade
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-best--arcade--game--20261201--2000-7a5af8)](https://make.fun/c/best-arcade-game-20261201-2000)
-[![reward](https://img.shields.io/badge/reward-%24100%20USDC-ffb020)](https://make.fun/c/best-arcade-game-20261201-2000)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun competition](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/giandraharfan11-crypto/best-arcade-game-20261201-2000-r2/rank.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/giandraharfan11-crypto/best-arcade-game-20261201-2000-r2/reward.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
 
 **Emberwisp** is an original arcade game built for the make.fun
 [best-arcade-game-20261201-2000](https://make.fun/c/best-arcade-game-20261201-2000)
